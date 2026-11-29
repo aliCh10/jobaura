@@ -1,7 +1,7 @@
 import './globals.css';
 import {Cairo, Inter} from 'next/font/google';
-import {getLocale} from 'next-intl/server';
 import type {ReactNode} from 'react';
+import {defaultLocale} from '@/i18n/locales';
 
 const inter = Inter({
   subsets: ['latin'],
@@ -15,13 +15,10 @@ const cairo = Cairo({
   display: 'swap'
 });
 
-export default async function RootLayout({children}: {children: ReactNode}) {
-  const locale = await getLocale();
-  const fontClass = locale === 'ar' ? 'font-arabic' : 'font-sans';
-
+export default function RootLayout({children}: {children: ReactNode}) {
   return (
-    <html lang={locale} dir={locale === 'ar' ? 'rtl' : 'ltr'} suppressHydrationWarning>
-      <body className={`${inter.variable} ${cairo.variable} min-h-screen ${fontClass}`}>
+    <html lang={defaultLocale} dir="ltr" suppressHydrationWarning>
+      <body className={`${inter.variable} ${cairo.variable} min-h-screen font-sans`}>
         {children}
       </body>
     </html>

@@ -16,7 +16,7 @@ export default function NotFound() {
           {labels.notFoundDescription}
         </p>
         <Link
-          href="/fr"
+          href="/fr/"
           className="mt-8 inline-flex items-center justify-center rounded-full bg-primary-600 px-6 py-3 font-semibold text-white shadow-soft transition hover:bg-primary-700 focus-visible:ring-2 focus-visible:ring-primary-500 focus-visible:ring-offset-2 dark:bg-gold-500 dark:text-primary-900 dark:hover:bg-gold-400"
         >
           {labels.backHome}

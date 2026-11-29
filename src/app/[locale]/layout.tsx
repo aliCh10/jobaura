@@ -56,8 +56,7 @@ export default async function LocaleLayout({
     <>
       <script
         dangerouslySetInnerHTML={{
-          __html:
-            "(function(){try{document.documentElement.classList.add('js');var s=localStorage.getItem('jobaura-theme');var d=s?s==='dark':window.matchMedia('(prefers-color-scheme: dark)').matches;document.documentElement.classList.toggle('dark',d)}catch(e){}})();"
+          __html: `(function(){try{document.documentElement.lang='${locale}';document.documentElement.dir='${locale === 'ar' ? 'rtl' : 'ltr'}';document.documentElement.classList.add('js');var s=localStorage.getItem('jobaura-theme');var d=s?s==='dark':window.matchMedia('(prefers-color-scheme: dark)').matches;document.documentElement.classList.toggle('dark',d)}catch(e){}})();`
         }}
       />
       <NextIntlClientProvider locale={locale} messages={messages}>

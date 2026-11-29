@@ -1,9 +1,11 @@
-import {getTranslations} from 'next-intl/server';
+'use client';
+
+import {useTranslations} from 'next-intl';
 import {ButtonLink} from '@/components/ui/Button';
 import {Container} from '@/components/ui/Container';
 
-export default async function NotFound() {
-  const t = await getTranslations('Errors');
+export default function NotFound() {
+  const t = useTranslations('Errors');
 
   return (
     <section className="border-b border-line bg-canvas py-20 sm:py-28">

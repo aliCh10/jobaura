@@ -4,11 +4,17 @@ import {notFound} from 'next/navigation';
 import {JobsExplorer} from '@/components/layout/JobsExplorer';
 import {Container} from '@/components/ui/Container';
 import {Reveal} from '@/components/ui/Reveal';
-import {defaultLocale, isLocale} from '@/i18n/locales';
+import {defaultLocale, isLocale, locales} from '@/i18n/locales';
 
 type JobsPageProps = {
   params: Promise<{locale: string}>;
 };
+
+export const dynamicParams = false;
+
+export function generateStaticParams() {
+  return locales.map((locale) => ({locale}));
+}
 
 export async function generateMetadata({
   params

@@ -39,7 +39,6 @@ export function Navbar() {
     {href: '/', label: t('home')},
     {href: '/jobs', label: t('jobs')},
     {href: '/#destinations', label: t('categories')},
-    {href: '/stories', label: t('stories')},
     {href: '/about', label: t('about')},
     {href: '/contact', label: t('contact')}
   ];

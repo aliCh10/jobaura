@@ -7,10 +7,11 @@
   },
   "scripts": {
     "dev": "next dev",
-    "build": "next build",
-    "start": "next start",
+    "build": "next build && node scripts/finalize-static.mjs",
+    "start": "node scripts/serve-out.mjs",
     "lint": "eslint src --ext .ts,.tsx",
     "typecheck": "tsc --noEmit",
+    "export": "npm run build",
     "images:fetch": "node scripts/fetch-destination-images.mjs"
   },
   "dependencies": {

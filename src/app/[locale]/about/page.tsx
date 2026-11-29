@@ -6,11 +6,17 @@ import {StatsGrid} from '@/components/layout/StatsGrid';
 import {ButtonLink} from '@/components/ui/Button';
 import {Container} from '@/components/ui/Container';
 import {Reveal} from '@/components/ui/Reveal';
-import {defaultLocale, isLocale} from '@/i18n/locales';
+import {defaultLocale, isLocale, locales} from '@/i18n/locales';
 
 type AboutPageProps = {
   params: Promise<{locale: string}>;
 };
+
+export const dynamicParams = false;
+
+export function generateStaticParams() {
+  return locales.map((locale) => ({locale}));
+}
 
 export async function generateMetadata({
   params

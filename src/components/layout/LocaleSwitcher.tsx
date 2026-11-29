@@ -3,12 +3,11 @@
 import {useLocale, useTranslations} from 'next-intl';
 import {useTransition, type ChangeEvent} from 'react';
 import {isLocale, locales, localeLabels} from '@/i18n/locales';
-import {usePathname, useRouter} from '@/i18n/navigation';
+import {getPathname, usePathname} from '@/i18n/navigation';
 
 export function LocaleSwitcher() {
   const locale = useLocale();
   const pathname = usePathname();
-  const router = useRouter();
   const t = useTranslations('LocaleSwitcher');
   const [isPending, startTransition] = useTransition();
 
@@ -19,10 +18,16 @@ export function LocaleSwitcher() {
       return;
     }
 
-    const search = window.location.search;
+    const localizedPath = getPathname({href: pathname, locale: nextLocale});
+    const destination =
+      localizedPath === '/' || localizedPath.endsWith('/')
+        ? localizedPath
+        : `${localizedPath}/`;
 
     startTransition(() => {
-      router.replace(`${pathname}${search}`, {locale: nextLocale});
+      window.location.assign(
+        `${destination}${window.location.search}${window.location.hash}`
+      );
     });
   };
 
