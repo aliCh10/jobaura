@@ -1,13 +1,20 @@
 import type {Metadata} from 'next';
-import Image from 'next/image';
 import {notFound} from 'next/navigation';
 import {getTranslations, setRequestLocale} from 'next-intl/server';
-import {ButtonLink} from '@/components/ui/Button';
+import {buttonStyles, ButtonLink} from '@/components/ui/Button';
 import {Container} from '@/components/ui/Container';
+import {DestinationImage} from '@/components/ui/DestinationImage';
 import {Reveal} from '@/components/ui/Reveal';
-import {getDestination, destinations} from '@/data/destinations';
+import {
+  destinations,
+  getDestination,
+  getFlagEmoji,
+  localize
+} from '@/data/destinations';
+import {jobs} from '@/data/jobs';
 import {isLocale, locales} from '@/i18n/locales';
 import {Link} from '@/i18n/navigation';
+import {hasDestinationImage} from '@/lib/destination-images';
 
 type DestinationPageProps = {
   params: Promise<{locale: string; slug: string}>;
@@ -31,14 +38,9 @@ export async function generateMetadata({
     return {};
   }
 
-  const t = await getTranslations({
-    locale,
-    namespace: 'Destinations.countries'
-  });
-
   return {
-    title: t(`${slug}.name`),
-    description: t(`${slug}.summary`)
+    title: localize(destination.name, locale),
+    description: localize(destination.summary, locale)
   };
 }
 
@@ -58,29 +60,40 @@ export default async function DestinationPage({params}: DestinationPageProps) {
   setRequestLocale(locale);
 
   const t = await getTranslations('Destinations');
-  const country = await getTranslations('Destinations.countries');
+  const name = localize(destination.name, locale);
+  const whatsappMessage = t('whatsappMessage', {
+    country: name,
+    iso: destination.iso
+  });
+  const emailSubject = t('emailSubject', {country: name, iso: destination.iso});
+  const emailBody = t('emailBody', {country: name, iso: destination.iso});
+  const whatsappNumber = process.env.WHATSAPP_NUMBER?.replace(/\D/g, '') ?? '';
+  const whatsappHref = `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(whatsappMessage)}`;
+  const emailHref = `mailto:${process.env.CONTACT_EMAIL ?? ''}?subject=${encodeURIComponent(emailSubject)}&body=${encodeURIComponent(emailBody)}`;
+  const opportunityCount = jobs.filter((job) => job.country === destination.slug).length;
 
   return (
     <>
       <section className="group relative overflow-hidden bg-slate-900">
         <div className="relative h-72 sm:h-96">
-          <Image
-            src={destination.image}
-            alt={country(`${slug}.imageAlt`)}
-            fill
+          <DestinationImage
+            slug={destination.slug}
+            iso={destination.iso}
+            name={name}
+            alt={localize(destination.imageAlt, locale)}
+            available={hasDestinationImage(destination.slug)}
+            eager
             sizes="100vw"
-            priority
-            className="object-cover transition-transform duration-700 group-hover:scale-105 motion-reduce:transform-none"
+            className="transition-transform duration-700 group-hover:scale-105 motion-reduce:transform-none"
           />
-          <div className="absolute inset-0 bg-gradient-to-t from-slate-900/85 via-slate-900/25 to-transparent" />
+          <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-slate-900/85 via-slate-900/25 to-transparent" />
           <Container className="relative flex h-full flex-col justify-end pb-10">
             <Reveal>
               <p className="text-xs font-semibold uppercase tracking-[0.18em] text-primary-200">
-                {country(`${slug}.region`)}
+                <span aria-hidden="true">{getFlagEmoji(destination.iso)}</span>{' '}
+                {destination.iso}
               </p>
-              <h1 className="mt-3 text-4xl font-bold text-white sm:text-5xl">
-                {country(`${slug}.name`)}
-              </h1>
+              <h1 className="mt-3 text-4xl font-bold text-white sm:text-5xl">{name}</h1>
             </Reveal>
           </Container>
         </div>
@@ -112,40 +125,39 @@ export default async function DestinationPage({params}: DestinationPageProps) {
           <Reveal className="mt-8 grid gap-10 lg:grid-cols-[1.4fr_1fr]" delay={80}>
             <div>
               <h2 className="text-2xl font-bold tracking-tight text-ink sm:text-3xl">
-                {t('overviewTitle')}
+                {t('detailsTitle')}
               </h2>
               <p className="mt-4 max-w-2xl text-base leading-7 text-ink-muted">
-                {country(`${slug}.overview`)}
+                {localize(destination.summary, locale)}
               </p>
               <div className="mt-8 flex flex-col gap-3 sm:flex-row">
                 <ButtonLink href="/jobs" size="lg">
                   {t('seeJobs')}
                 </ButtonLink>
-                <ButtonLink href="/apply" variant="outline" size="lg">
-                  {t('apply')}
-                </ButtonLink>
+                <a
+                  href={whatsappHref}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className={buttonStyles({size: 'lg'})}
+                >
+                  {t('whatsappCta')}
+                </a>
+                <a href={emailHref} className={buttonStyles({variant: 'outline', size: 'lg'})}>
+                  {t('emailCta')}
+                </a>
               </div>
             </div>
 
             <aside className="rounded-3xl border border-line bg-surfaceAlt p-6 transition-shadow hover:shadow-glow sm:p-8">
-              <h2 className="text-lg font-semibold text-ink">
-                {t('factsTitle')}
-              </h2>
+              <h2 className="text-lg font-semibold text-ink">{t('factsTitle')}</h2>
               <dl className="mt-5 space-y-5">
                 <div>
                   <dt className="text-xs font-semibold uppercase tracking-[0.14em] text-ink-muted">
-                    {t('capital')}
+                    {t('isoCode')}
                   </dt>
                   <dd className="mt-1 text-sm font-medium text-ink">
-                    {country(`${slug}.capital`)}
-                  </dd>
-                </div>
-                <div>
-                  <dt className="text-xs font-semibold uppercase tracking-[0.14em] text-ink-muted">
-                    {t('language')}
-                  </dt>
-                  <dd className="mt-1 text-sm font-medium text-ink">
-                    {country(`${slug}.language`)}
+                    <span aria-hidden="true">{getFlagEmoji(destination.iso)}</span>{' '}
+                    {destination.iso}
                   </dd>
                 </div>
                 <div>
@@ -153,7 +165,23 @@ export default async function DestinationPage({params}: DestinationPageProps) {
                     {t('sectors')}
                   </dt>
                   <dd className="mt-1 text-sm font-medium text-ink">
-                    {country(`${slug}.sectors`)}
+                    <ul className="space-y-1">
+                      {destination.sectors.map((sector, index) => (
+                        <li key={index}>{localize(sector, locale)}</li>
+                      ))}
+                    </ul>
+                  </dd>
+                </div>
+                <div>
+                  <dt className="text-xs font-semibold uppercase tracking-[0.14em] text-ink-muted">
+                    {t('requirementsTitle')}
+                  </dt>
+                  <dd className="mt-1 text-sm font-medium text-ink">
+                    <ul className="space-y-1">
+                      {destination.requirements.map((requirement, index) => (
+                        <li key={index}>{localize(requirement, locale)}</li>
+                      ))}
+                    </ul>
                   </dd>
                 </div>
                 <div>
@@ -161,7 +189,7 @@ export default async function DestinationPage({params}: DestinationPageProps) {
                     {t('opportunities')}
                   </dt>
                   <dd className="mt-1 text-sm font-medium text-ink">
-                    {t('jobs', {count: destination.jobs})}
+                    {t('jobs', {count: opportunityCount})}
                   </dd>
                 </div>
               </dl>

@@ -1,0 +1,206 @@
+[
+  {
+    "slug": "armenia",
+    "iso": "AM",
+    "name": {
+      "fr": "Arménie",
+      "en": "Armenia",
+      "ar": "أرمينيا"
+    },
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Yerevan_skyline_from_the_Cafesjian_Museum_of_Art.JPG/1920px-Yerevan_skyline_from_the_Cafesjian_Museum_of_Art.JPG",
+    "imageAlt": {
+      "fr": "Skyline de Yerevan, Arménie",
+      "en": "Yerevan skyline, Armenia",
+      "ar": "أفق يريفان، أرمينيا"
+    },
+    "summary": {
+      "fr": "À COMPLÉTER PAR LE CLIENT",
+      "en": "À COMPLÉTER PAR LE CLIENT",
+      "ar": "À COMPLÉTER PAR LE CLIENT"
+    },
+    "sectors": [
+      {
+        "fr": "À COMPLÉTER PAR LE CLIENT",
+        "en": "À COMPLÉTER PAR LE CLIENT",
+        "ar": "À COMPLÉTER PAR LE CLIENT"
+      }
+    ],
+    "requirements": [
+      {
+        "fr": "À COMPLÉTER PAR LE CLIENT",
+        "en": "À COMPLÉTER PAR LE CLIENT",
+        "ar": "À COMPLÉTER PAR LE CLIENT"
+      }
+    ]
+  },
+  {
+    "slug": "belgium",
+    "iso": "BE",
+    "name": {
+      "fr": "Belgique",
+      "en": "Belgium",
+      "ar": "بلجيكا"
+    },
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Grand-Place_%28Brussels%29_-_View_of_the_Brussels_Town_Hall_and_adjacent_Baroque_guildhouses.jpg/1920px-Grand-Place_%28Brussels%29_-_View_of_the_Brussels_Town_Hall_and_adjacent_Baroque_guildhouses.jpg",
+    "imageAlt": {
+      "fr": "Grand-Place de Bruxelles avec l’hôtel de ville",
+      "en": "Grand Place in Brussels with the town hall",
+      "ar": "ساحة الغراند بلاس في بروكسل مع مبنى البلدية"
+    },
+    "summary": {
+      "fr": "À COMPLÉTER PAR LE CLIENT",
+      "en": "À COMPLÉTER PAR LE CLIENT",
+      "ar": "À COMPLÉTER PAR LE CLIENT"
+    },
+    "sectors": [
+      {
+        "fr": "À COMPLÉTER PAR LE CLIENT",
+        "en": "À COMPLÉTER PAR LE CLIENT",
+        "ar": "À COMPLÉTER PAR LE CLIENT"
+      }
+    ],
+    "requirements": [
+      {
+        "fr": "À COMPLÉTER PAR LE CLIENT",
+        "en": "À COMPLÉTER PAR LE CLIENT",
+        "ar": "À COMPLÉTER PAR LE CLIENT"
+      }
+    ]
+  },
+  {
+    "slug": "bulgaria",
+    "iso": "BG",
+    "name": {
+      "fr": "Bulgarie",
+      "en": "Bulgaria",
+      "ar": "بلغاريا"
+    },
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Alexander_Nevsky_Cathedral_in_Sofia%2C_Bulgaria.jpg/1920px-Alexander_Nevsky_Cathedral_in_Sofia%2C_Bulgaria.jpg",
+    "imageAlt": {
+      "fr": "Cathédrale Alexandre Nevski à Sofia",
+      "en": "Alexander Nevsky Cathedral in Sofia",
+      "ar": "كاتدرائية ألكسندر نيفسكي في صوفيا"
+    },
+    "summary": {
+      "fr": "À COMPLÉTER PAR LE CLIENT",
+      "en": "À COMPLÉTER PAR LE CLIENT",
+      "ar": "À COMPLÉTER PAR LE CLIENT"
+    },
+    "sectors": [
+      {
+        "fr": "À COMPLÉTER PAR LE CLIENT",
+        "en": "À COMPLÉTER PAR LE CLIENT",
+        "ar": "À COMPLÉTER PAR LE CLIENT"
+      }
+    ],
+    "requirements": [
+      {
+        "fr": "À COMPLÉTER PAR LE CLIENT",
+        "en": "À COMPLÉTER PAR LE CLIENT",
+        "ar": "À COMPLÉTER PAR LE CLIENT"
+      }
+    ]
+  },
+  {
+    "slug": "croatia",
+    "iso": "HR",
+    "name": {
+      "fr": "Croatie",
+      "en": "Croatia",
+      "ar": "كرواتيا"
+    },
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Dubrovnik_-_The_old_town_%281%29.jpg/1920px-Dubrovnik_-_The_old_town_%281%29.jpg",
+    "imageAlt": {
+      "fr": "Vieille ville de Dubrovnik",
+      "en": "Old town of Dubrovnik",
+      "ar": "مدينة دوبروفنيك القديمة"
+    },
+    "summary": {
+      "fr": "À COMPLÉTER PAR LE CLIENT",
+      "en": "À COMPLÉTER PAR LE CLIENT",
+      "ar": "À COMPLÉTER PAR LE CLIENT"
+    },
+    "sectors": [
+      {
+        "fr": "À COMPLÉTER PAR LE CLIENT",
+        "en": "À COMPLÉTER PAR LE CLIENT",
+        "ar": "À COMPLÉTER PAR LE CLIENT"
+      }
+    ],
+    "requirements": [
+      {
+        "fr": "À COMPLÉTER PAR LE CLIENT",
+        "en": "À COMPLÉTER PAR LE CLIENT",
+        "ar": "À COMPLÉTER PAR LE CLIENT"
+      }
+    ]
+  },
+  {
+    "slug": "germany",
+    "iso": "DE",
+    "name": {
+      "fr": "Allemagne",
+      "en": "Germany",
+      "ar": "ألمانيا"
+    },
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Reichstag_building_Berlin_view_from_west_before_sunset.jpg/1920px-Reichstag_building_Berlin_view_from_west_before_sunset.jpg",
+    "imageAlt": {
+      "fr": "Bâtiment du Reichstag à Berlin",
+      "en": "Reichstag building in Berlin",
+      "ar": "مبنى الرايخستاغ في برلين"
+    },
+    "summary": {
+      "fr": "À COMPLÉTER PAR LE CLIENT",
+      "en": "À COMPLÉTER PAR LE CLIENT",
+      "ar": "À COMPLÉTER PAR LE CLIENT"
+    },
+    "sectors": [
+      {
+        "fr": "À COMPLÉTER PAR LE CLIENT",
+        "en": "À COMPLÉTER PAR LE CLIENT",
+        "ar": "À COMPLÉTER PAR LE CLIENT"
+      }
+    ],
+    "requirements": [
+      {
+        "fr": "À COMPLÉTER PAR LE CLIENT",
+        "en": "À COMPLÉTER PAR LE CLIENT",
+        "ar": "À COMPLÉTER PAR LE CLIENT"
+      }
+    ]
+  },
+  {
+    "slug": "hungary",
+    "iso": "HU",
+    "name": {
+      "fr": "Hongrie",
+      "en": "Hungary",
+      "ar": "المجر"
+    },
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Budapest_Parliament_4604.JPG/1920px-Budapest_Parliament_4604.JPG",
+    "imageAlt": {
+      "fr": "Parlement hongrois à Budapest",
+      "en": "Hungarian Parliament Building in Budapest",
+      "ar": "مبنى البرلمان المجري في بودابست"
+    },
+    "summary": {
+      "fr": "À COMPLÉTER PAR LE CLIENT",
+      "en": "À COMPLÉTER PAR LE CLIENT",
+      "ar": "À COMPLÉTER PAR LE CLIENT"
+    },
+    "sectors": [
+      {
+        "fr": "À COMPLÉTER PAR LE CLIENT",
+        "en": "À COMPLÉTER PAR LE CLIENT",
+        "ar": "À COMPLÉTER PAR LE CLIENT"
+      }
+    ],
+    "requirements": [
+      {
+        "fr": "À COMPLÉTER PAR LE CLIENT",
+        "en": "À COMPLÉTER PAR LE CLIENT",
+        "ar": "À COMPLÉTER PAR LE CLIENT"
+      }
+    ]
+  }
+]

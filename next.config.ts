@@ -7,21 +7,7 @@ const nextConfig: NextConfig = {
   output: 'standalone',
   outputFileTracingRoot: process.cwd(),
   reactStrictMode: true,
-  poweredByHeader: false,
-  images: {
-    remotePatterns: [
-      {
-        protocol: 'https',
-        hostname: 'thumb.wikimedia.org',
-        pathname: '/wikipedia/**'
-      },
-      {
-        protocol: 'https',
-        hostname: 'upload.wikimedia.org',
-        pathname: '/wikipedia/**'
-      }
-    ]
-  }
+  poweredByHeader: false
 };
 
 export default withNextIntl(nextConfig);

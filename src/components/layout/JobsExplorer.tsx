@@ -1,14 +1,23 @@
 'use client';
 
-import {useTranslations} from 'next-intl';
+import {useLocale, useTranslations} from 'next-intl';
 import {useId, useMemo, useState} from 'react';
 import {ButtonLink} from '@/components/ui/Button';
 import {Reveal} from '@/components/ui/Reveal';
-import {destinations, type DestinationSlug} from '@/data/destinations';
+import {
+  destinations,
+  getFlagEmoji,
+  localize,
+  type Destination,
+  type DestinationSlug
+} from '@/data/destinations';
 import {getLanguageOptions, jobs, type JobLanguage} from '@/data/jobs';
 
 const titleOptions = jobs.map((job) => job.id);
 const languageOptions = getLanguageOptions();
+const destinationBySlug = Object.fromEntries(
+  destinations.map((destination) => [destination.slug, destination])
+) as Record<DestinationSlug, Destination>;
 
 function FilterIcon({className = 'h-5 w-5'}: {className?: string}) {
   return (
@@ -96,7 +105,7 @@ function ArrowIcon() {
 export function JobsExplorer() {
   const t = useTranslations('Jobs');
   const offers = useTranslations('Jobs.offers');
-  const country = useTranslations('Destinations.countries');
+  const locale = useLocale();
   const languageT = useTranslations('Jobs.languages');
   const contractT = useTranslations('Jobs.contracts');
   const uid = useId();
@@ -204,7 +213,7 @@ export function JobsExplorer() {
                     value={destination.slug}
                     className={optionClass}
                   >
-                    {country(`${destination.slug}.name`)}
+                    {getFlagEmoji(destination.iso)} {localize(destination.name, locale)}
                   </option>
                 ))}
               </select>
@@ -275,7 +284,10 @@ export function JobsExplorer() {
                   </h3>
                   <p className="mt-1 inline-flex items-center gap-1.5 text-sm font-medium text-primary-700 dark:text-primary-200">
                     <PinIcon />
-                    {country(`${job.country}.name`)}
+                    <span aria-hidden="true">
+                      {getFlagEmoji(destinationBySlug[job.country].iso)}
+                    </span>
+                    {localize(destinationBySlug[job.country].name, locale)}
                   </p>
                   <p className="mt-3 text-sm leading-6 text-ink-muted">
                     {offers(`${job.id}.summary`)}

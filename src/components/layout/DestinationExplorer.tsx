@@ -1,11 +1,28 @@
 'use client';
 
-import Image from 'next/image';
-import {useTranslations} from 'next-intl';
+import {useLocale, useTranslations} from 'next-intl';
 import {useMemo, useState, type FormEvent} from 'react';
-import {destinations, type DestinationSlug} from '@/data/destinations';
+import {
+  destinations,
+  getFlagEmoji,
+  localize,
+  type DestinationSlug
+} from '@/data/destinations';
+import {jobs} from '@/data/jobs';
+import {DestinationImage} from '@/components/ui/DestinationImage';
 import {Reveal} from '@/components/ui/Reveal';
 import {Link} from '@/i18n/navigation';
+
+type DestinationExplorerProps = {
+  imageAvailability: Record<DestinationSlug, boolean>;
+};
+
+const jobCounts = Object.fromEntries(
+  destinations.map((destination) => [
+    destination.slug,
+    jobs.filter((job) => job.country === destination.slug).length
+  ])
+) as Record<DestinationSlug, number>;
 
 function SearchIcon({className = 'h-5 w-5'}: {className?: string}) {
   return (
@@ -37,9 +54,9 @@ function ChevronIcon() {
   );
 }
 
-export function DestinationExplorer() {
+export function DestinationExplorer({imageAvailability}: DestinationExplorerProps) {
   const t = useTranslations('Destinations');
-  const country = useTranslations('Destinations.countries');
+  const locale = useLocale();
   const [query, setQuery] = useState('');
   const [selectedCountry, setSelectedCountry] = useState<DestinationSlug | 'all'>(
     'all'
@@ -59,13 +76,13 @@ export function DestinationExplorer() {
 
       return [
         destination.slug,
-        country(`${destination.slug}.name`),
-        country(`${destination.slug}.region`),
-        country(`${destination.slug}.summary`),
-        country(`${destination.slug}.sectors`)
+        destination.iso,
+        localize(destination.name, locale),
+        localize(destination.summary, locale),
+        ...destination.sectors.map((sector) => localize(sector, locale))
       ].some((field) => field.toLocaleLowerCase().includes(term));
     });
-  }, [query, selectedCountry, country]);
+  }, [query, selectedCountry, locale]);
 
   const clearSearch = () => {
     setQuery('');
@@ -128,7 +145,7 @@ export function DestinationExplorer() {
                   value={destination.slug}
                   className="bg-surface text-ink dark:bg-surfaceAlt dark:text-ink"
                 >
-                  {country(`${destination.slug}.name`)}
+                  {getFlagEmoji(destination.iso)} {localize(destination.name, locale)}
                 </option>
               ))}
             </select>
@@ -164,55 +181,63 @@ export function DestinationExplorer() {
       <div id="destination-results" className="scroll-mt-24">
         {filtered.length > 0 ? (
           <div className="mt-6 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-            {filtered.map((destination, index) => (
-              <Reveal key={destination.slug} className="h-full" delay={index * 70}>
-                <Link
-                  href={`/destinations/${destination.slug}`}
-                  className="interactive-card group block h-full overflow-hidden focus-visible:ring-2 focus-visible:ring-primary-500"
-                >
-                  <div className="relative aspect-[16/10] overflow-hidden bg-surfaceAlt">
-                    <Image
-                      src={destination.image}
-                      alt={country(`${destination.slug}.imageAlt`)}
-                      fill
-                      sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
-                      className="object-cover transition-transform duration-500 group-hover:scale-105 motion-reduce:transform-none"
-                    />
-                    <span className="absolute bottom-3 start-3 rounded-full bg-white/90 px-3 py-1 text-xs font-semibold text-primary-700 backdrop-blur dark:bg-primary-900/85 dark:text-white">
-                      {t('jobs', {count: destination.jobs})}
-                    </span>
-                  </div>
-                  <div className="p-6">
-                    <div className="flex items-center justify-between gap-4">
-                      <h3 className="text-xl font-semibold text-ink">
-                        {country(`${destination.slug}.name`)}
-                      </h3>
-                      <span className="text-xs font-semibold uppercase tracking-[0.12em] text-primary-600 dark:text-primary-200">
-                        {country(`${destination.slug}.region`)}
+            {filtered.map((destination, index) => {
+              const name = localize(destination.name, locale);
+
+              return (
+                <Reveal key={destination.slug} className="h-full" delay={index * 70}>
+                  <Link
+                    href={`/destinations/${destination.slug}`}
+                    className="interactive-card group block h-full overflow-hidden focus-visible:ring-2 focus-visible:ring-primary-500"
+                  >
+                    <div className="relative aspect-[16/10] overflow-hidden bg-surfaceAlt">
+                      <DestinationImage
+                        slug={destination.slug}
+                        iso={destination.iso}
+                        name={name}
+                        alt={localize(destination.imageAlt, locale)}
+                        available={imageAvailability[destination.slug]}
+                        className="transition-transform duration-500 group-hover:scale-105 motion-reduce:transform-none"
+                      />
+                      {jobCounts[destination.slug] > 0 ? (
+                        <span className="absolute bottom-3 start-3 rounded-full bg-white/90 px-3 py-1 text-xs font-semibold text-primary-700 backdrop-blur dark:bg-primary-900/85 dark:text-white">
+                          {t('jobs', {count: jobCounts[destination.slug]})}
+                        </span>
+                      ) : null}
+                    </div>
+                    <div className="p-6">
+                      <div className="flex items-center justify-between gap-4">
+                        <h3 className="inline-flex items-center gap-2 text-xl font-semibold text-ink">
+                          <span aria-hidden="true">{getFlagEmoji(destination.iso)}</span>
+                          {name}
+                        </h3>
+                        <span className="text-xs font-semibold uppercase tracking-[0.12em] text-primary-600 dark:text-primary-200">
+                          {destination.iso}
+                        </span>
+                      </div>
+                      <p className="mt-3 text-sm leading-6 text-ink-muted">
+                        {localize(destination.summary, locale)}
+                      </p>
+                      <span className="mt-5 inline-flex items-center gap-2 text-sm font-semibold text-primary-700 dark:text-primary-200">
+                        {t('explore')}
+                        <svg
+                          aria-hidden="true"
+                          viewBox="0 0 24 24"
+                          fill="none"
+                          stroke="currentColor"
+                          strokeWidth="2"
+                          strokeLinecap="round"
+                          strokeLinejoin="round"
+                          className="h-4 w-4 transition-transform group-hover:translate-x-1 rtl:rotate-180 rtl:group-hover:-translate-x-1"
+                        >
+                          <path d="M5 12h14M13 6l6 6-6 6" />
+                        </svg>
                       </span>
                     </div>
-                    <p className="mt-3 text-sm leading-6 text-ink-muted">
-                      {country(`${destination.slug}.summary`)}
-                    </p>
-                    <span className="mt-5 inline-flex items-center gap-2 text-sm font-semibold text-primary-700 dark:text-primary-200">
-                      {t('explore')}
-                      <svg
-                        aria-hidden="true"
-                        viewBox="0 0 24 24"
-                        fill="none"
-                        stroke="currentColor"
-                        strokeWidth="2"
-                        strokeLinecap="round"
-                        strokeLinejoin="round"
-                        className="h-4 w-4 transition-transform group-hover:translate-x-1 rtl:rotate-180 rtl:group-hover:-translate-x-1"
-                      >
-                        <path d="M5 12h14M13 6l6 6-6 6" />
-                      </svg>
-                    </span>
-                  </div>
-                </Link>
-              </Reveal>
-            ))}
+                  </Link>
+                </Reveal>
+              );
+            })}
           </div>
         ) : (
           <Reveal className="mt-6 rounded-3xl border border-dashed border-line bg-surfaceAlt p-10 text-center">

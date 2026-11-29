@@ -70,7 +70,7 @@
     "title": "Où vous accompagnons-nous ?",
     "description": "Découvrez nos pays de recrutement et trouvez celui qui correspond à votre projet international.",
     "searchLabel": "Rechercher une destination",
-    "searchPlaceholder": "Pays, région ou secteur…",
+    "searchPlaceholder": "Pays ou code ISO…",
     "allCountries": "Tous les pays",
     "searchButton": "Rechercher",
     "clearSearch": "Effacer la recherche",
@@ -79,76 +79,18 @@
     "jobs": "{count} opportunités",
     "explore": "Découvrir le pays",
     "back": "Toutes les destinations",
-    "overviewTitle": "Pourquoi choisir cette destination ?",
+    "detailsTitle": "Informations sur la destination",
     "factsTitle": "Informations clés",
-    "capital": "Capitale",
-    "language": "Langue",
+    "isoCode": "Code ISO",
     "sectors": "Secteurs porteurs",
+    "requirementsTitle": "Conditions à renseigner",
     "opportunities": "Opportunités",
     "seeJobs": "Voir les offres",
-    "apply": "Candidature spontanée",
-    "countries": {
-      "poland": {
-        "name": "Pologne",
-        "region": "Europe centrale",
-        "summary": "Un marché dynamique pour l’informatique, l’industrie et la logistique.",
-        "imageAlt": "Vue aérienne de Varsovie",
-        "overview": "La Pologne offre un écosystème professionnel en forte croissance, un coût de vie maîtrisé et une bonne qualité de vie dans ses grandes villes.",
-        "capital": "Varsovie",
-        "language": "Polonais",
-        "sectors": "Informatique, industrie, logistique"
-      },
-      "malta": {
-        "name": "Malte",
-        "region": "Méditerranée",
-        "summary": "Un pôle attirant pour les services financiers, le gaming et le tourisme.",
-        "imageAlt": "Architecture de La Valette",
-        "overview": "Malte combine un cadre de vie méditerranéen, une économie ouverte sur l’international et des opportunités dans de nombreux secteurs spécialisés.",
-        "capital": "La Valette",
-        "language": "Anglais, maltais",
-        "sectors": "Services financiers, gaming, tourisme"
-      },
-      "germany": {
-        "name": "Allemagne",
-        "region": "Europe centrale",
-        "summary": "Une économie solide avec une forte demande dans l’ingénierie et le numérique.",
-        "imageAlt": "Vue de Berlin",
-        "overview": "L’Allemagne propose des perspectives durables dans un marché du travail structuré, avec des villes internationales et une excellente qualité de vie.",
-        "capital": "Berlin",
-        "language": "Allemand",
-        "sectors": "Ingénierie, numérique, santé"
-      },
-      "spain": {
-        "name": "Espagne",
-        "region": "Europe du Sud",
-        "summary": "Un cadre de vie attractif et des opportunités dans le tourisme et la tech.",
-        "imageAlt": "Vue de Madrid",
-        "overview": "L’Espagne séduit par son art de vivre, sa communauté internationale et son écosystème de startup en pleine expansion.",
-        "capital": "Madrid",
-        "language": "Espagnol",
-        "sectors": "Tourisme, technologie, commerce"
-      },
-      "netherlands": {
-        "name": "Pays-Bas",
-        "region": "Europe de l’Ouest",
-        "summary": "Un environnement international pour la logistique, la tech et la finance.",
-        "imageAlt": "Canaux d’Amsterdam",
-        "overview": "Les Pays-Bas offrent un marché du travail ouvert, une qualité de vie élevée et de nombreuses opportunités dans les secteurs innovants.",
-        "capital": "Amsterdam",
-        "language": "Néerlandais, anglais",
-        "sectors": "Logistique, technologie, finance"
-      },
-      "canada": {
-        "name": "Canada",
-        "region": "Amérique du Nord",
-        "summary": "Une destination multiculturelle avec une forte demande de talents qualifiés.",
-        "imageAlt": "Vue de Toronto",
-        "overview": "Le Canada accueille les talents du monde entier avec des programmes d’immigration clairs, des villes dynamiques et de nombreux secteurs en croissance.",
-        "capital": "Ottawa",
-        "language": "Anglais, français",
-        "sectors": "Technologie, santé, construction"
-      }
-    }
+    "whatsappCta": "Écrire sur WhatsApp",
+    "emailCta": "Envoyer un e-mail",
+    "whatsappMessage": "Bonjour, je souhaite recevoir des informations sur la destination {country} ({iso}).",
+    "emailSubject": "Demande d’informations — {country} ({iso})",
+    "emailBody": "Bonjour,\n\nJe souhaite recevoir des informations sur la destination {country} ({iso}).\n\nCordialement,"
   },
   "Contact": {
     "metaTitle": "Contact — Jobaura International",
@@ -197,11 +139,7 @@
     "languages": {
       "english": "Anglais",
       "french": "Français",
-      "german": "Allemand",
-      "spanish": "Espagnol",
-      "dutch": "Néerlandais",
-      "polish": "Polonais",
-      "maltese": "Maltais"
+      "german": "Allemand"
     },
     "contracts": {
       "permanent": "CDI",
@@ -211,7 +149,7 @@
     "offers": {
       "software-engineer": {
         "title": "Ingénieur logiciel",
-        "summary": "Concevez et déployez des services web dans une équipe internationale à Varsovie."
+        "summary": "Concevez et déployez des services web au sein d’une équipe internationale."
       },
       "warehouse-manager": {
         "title": "Responsable entrepôt",
@@ -235,7 +173,7 @@
       },
       "hospitality-manager": {
         "title": "Responsable hôtellerie",
-        "summary": "Supervisez l’accueil et les opérations d’un établissement touristique à Madrid."
+        "summary": "Supervisez l’accueil et les opérations d’un établissement touristique."
       },
       "frontend-developer": {
         "title": "Développeur frontend",

@@ -1,14 +1,6 @@
 import type {DestinationSlug} from './destinations';
 
-export const jobLanguages = [
-  'english',
-  'french',
-  'german',
-  'spanish',
-  'dutch',
-  'polish',
-  'maltese'
-] as const;
+export const jobLanguages = ['english', 'french', 'german'] as const;
 
 export type JobLanguage = (typeof jobLanguages)[number];
 
@@ -26,67 +18,67 @@ export type Job = {
 export const jobs: Job[] = [
   {
     id: 'software-engineer',
-    country: 'poland',
-    languages: ['english', 'polish'],
+    country: 'armenia',
+    languages: ['english', 'french'],
     contract: 'permanent'
   },
   {
     id: 'warehouse-manager',
-    country: 'poland',
-    languages: ['english', 'polish'],
+    country: 'armenia',
+    languages: ['english', 'french'],
     contract: 'permanent'
   },
   {
     id: 'financial-analyst',
-    country: 'malta',
-    languages: ['english', 'maltese'],
+    country: 'belgium',
+    languages: ['english', 'french'],
     contract: 'permanent'
   },
   {
     id: 'customer-support-specialist',
-    country: 'malta',
+    country: 'belgium',
     languages: ['english', 'french'],
     contract: 'fixedTerm'
   },
   {
     id: 'mechanical-engineer',
-    country: 'germany',
-    languages: ['german', 'english'],
+    country: 'bulgaria',
+    languages: ['english', 'german'],
     contract: 'permanent'
   },
   {
     id: 'nurse',
+    country: 'bulgaria',
+    languages: ['english', 'german'],
+    contract: 'permanent'
+  },
+  {
+    id: 'hospitality-manager',
+    country: 'croatia',
+    languages: ['english', 'german'],
+    contract: 'permanent'
+  },
+  {
+    id: 'frontend-developer',
+    country: 'germany',
+    languages: ['german', 'english'],
+    contract: 'fixedTerm'
+  },
+  {
+    id: 'logistics-coordinator',
     country: 'germany',
     languages: ['german', 'english'],
     contract: 'permanent'
   },
   {
-    id: 'hospitality-manager',
-    country: 'spain',
-    languages: ['spanish', 'english'],
-    contract: 'permanent'
-  },
-  {
-    id: 'frontend-developer',
-    country: 'spain',
-    languages: ['english', 'spanish'],
-    contract: 'fixedTerm'
-  },
-  {
-    id: 'logistics-coordinator',
-    country: 'netherlands',
-    languages: ['english', 'dutch'],
-    contract: 'permanent'
-  },
-  {
     id: 'marketing-assistant',
-    country: 'netherlands',
-    languages: ['dutch', 'english'],
+    country: 'hungary',
+    languages: ['english', 'german'],
     contract: 'internship'
   },
   {
     id: 'data-analyst',
-    country: 'canada',
+    country: 'hungary',
     languages: ['english', 'french'],
     contract: 'permanent'
   }

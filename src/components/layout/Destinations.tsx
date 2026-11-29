@@ -1,10 +1,12 @@
 import {useTranslations} from 'next-intl';
+import {getDestinationImageAvailability} from '@/lib/destination-images';
 import {Container} from '@/components/ui/Container';
 import {Reveal} from '@/components/ui/Reveal';
 import {DestinationExplorer} from './DestinationExplorer';
 
 export function Destinations() {
   const t = useTranslations('Destinations');
+  const imageAvailability = getDestinationImageAvailability();
 
   return (
     <section
@@ -23,7 +25,7 @@ export function Destinations() {
             {t('description')}
           </p>
         </Reveal>
-        <DestinationExplorer />
+        <DestinationExplorer imageAvailability={imageAvailability} />
       </Container>
     </section>
   );

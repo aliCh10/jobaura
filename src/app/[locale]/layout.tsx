@@ -50,6 +50,7 @@ export default async function LocaleLayout({
 
   const messages = await getMessages();
   const t = await getTranslations('Common');
+  const contactEmail = process.env.CONTACT_EMAIL || 'habibessefi1999@gmail.com';
 
   return (
     <>
@@ -70,14 +71,14 @@ export default async function LocaleLayout({
         <main id="main-content">{children}</main>
         <Footer
           phone={process.env.CONTACT_PHONE}
-          email={process.env.CONTACT_EMAIL}
+          email={contactEmail}
           website={process.env.CONTACT_WEBSITE}
           facebook={process.env.CONTACT_FACEBOOK}
         />
         <FloatingContact
           whatsappNumber={process.env.WHATSAPP_NUMBER}
           phone={process.env.CONTACT_PHONE}
-          email={process.env.CONTACT_EMAIL}
+          email={contactEmail}
           website={process.env.CONTACT_WEBSITE}
         />
         <BackToTop />
