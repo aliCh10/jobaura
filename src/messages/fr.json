@@ -1,0 +1,317 @@
+{
+  "Meta": {
+    "siteName": "Jobaura International",
+    "homeTitle": "Recrutement international — Jobaura International",
+    "homeDescription": "Jobaura accompagne les candidats qui souhaitent travailler à l’étranger et les entreprises qui recrutent au-delà des frontières."
+  },
+  "Common": {
+    "skipToContent": "Aller au contenu principal",
+    "loading": "Chargement en cours…",
+    "backToTop": "Retour en haut"
+  },
+  "Errors": {
+    "notFoundTitle": "Cette page est introuvable",
+    "notFoundDescription": "La page que vous cherchez n’existe pas ou a été déplacée.",
+    "backHome": "Retour à l’accueil",
+    "errorTitle": "Une erreur est survenue",
+    "errorDescription": "Nous n’avons pas pu afficher cette page. Réessayez dans un instant.",
+    "retry": "Réessayer"
+  },
+  "Navigation": {
+    "home": "Accueil",
+    "jobs": "Offres d’emploi",
+    "categories": "Destinations",
+    "stories": "Témoignages",
+    "about": "À propos",
+    "contact": "Contact",
+    "apply": "Candidature spontanée",
+    "openMenu": "Ouvrir le menu",
+    "closeMenu": "Fermer le menu",
+    "theme": "Thème"
+  },
+  "LocaleSwitcher": {
+    "label": "Choisir la langue"
+  },
+  "Theme": {
+    "toggle": "Changer de thème",
+    "light": "Passer en mode clair",
+    "dark": "Passer en mode sombre"
+  },
+  "Stats": {
+    "title": "Jobaura en chiffres",
+    "openJobs": "Offres ouvertes",
+    "visasApproved": "Visas approuvés",
+    "partners": "Partenaires",
+    "countries": "Pays"
+  },
+  "ContactLinks": {
+    "phone": "Appeler Jobaura",
+    "email": "Écrire à Jobaura",
+    "whatsapp": "Discuter sur WhatsApp",
+    "website": "Visiter jobaurainternational.com",
+    "facebook": "Jobaura International sur Facebook"
+  },
+  "Footer": {
+    "tagline": "Des opportunités internationales, accompagnées avec sérieux.",
+    "explore": "Explorer",
+    "contact": "Contact",
+    "contactButton": "Nous contacter",
+    "rights": "© {year} Jobaura International. Tous droits réservés."
+  },
+  "Home": {
+    "eyebrow": "Recrutement international",
+    "title": "Votre prochain poste commence au-delà des frontières",
+    "description": "Nous accompagnons les talents francophones et internationaux vers des opportunités durables à l’étranger, de la première candidature à l’installation.",
+    "exploreJobs": "Découvrir les offres",
+    "spontaneousApply": "Postuler spontanément"
+  },
+  "Destinations": {
+    "eyebrow": "Nos destinations",
+    "title": "Où vous accompagnons-nous ?",
+    "description": "Découvrez nos pays de recrutement et trouvez celui qui correspond à votre projet international.",
+    "searchLabel": "Rechercher une destination",
+    "searchPlaceholder": "Pays, région ou secteur…",
+    "allCountries": "Tous les pays",
+    "searchButton": "Rechercher",
+    "clearSearch": "Effacer la recherche",
+    "noResults": "Aucune destination ne correspond à votre recherche.",
+    "resultsCount": "{count, plural, one {# destination} other {# destinations}}",
+    "jobs": "{count} opportunités",
+    "explore": "Découvrir le pays",
+    "back": "Toutes les destinations",
+    "overviewTitle": "Pourquoi choisir cette destination ?",
+    "factsTitle": "Informations clés",
+    "capital": "Capitale",
+    "language": "Langue",
+    "sectors": "Secteurs porteurs",
+    "opportunities": "Opportunités",
+    "seeJobs": "Voir les offres",
+    "apply": "Candidature spontanée",
+    "countries": {
+      "poland": {
+        "name": "Pologne",
+        "region": "Europe centrale",
+        "summary": "Un marché dynamique pour l’informatique, l’industrie et la logistique.",
+        "imageAlt": "Vue aérienne de Varsovie",
+        "overview": "La Pologne offre un écosystème professionnel en forte croissance, un coût de vie maîtrisé et une bonne qualité de vie dans ses grandes villes.",
+        "capital": "Varsovie",
+        "language": "Polonais",
+        "sectors": "Informatique, industrie, logistique"
+      },
+      "malta": {
+        "name": "Malte",
+        "region": "Méditerranée",
+        "summary": "Un pôle attirant pour les services financiers, le gaming et le tourisme.",
+        "imageAlt": "Architecture de La Valette",
+        "overview": "Malte combine un cadre de vie méditerranéen, une économie ouverte sur l’international et des opportunités dans de nombreux secteurs spécialisés.",
+        "capital": "La Valette",
+        "language": "Anglais, maltais",
+        "sectors": "Services financiers, gaming, tourisme"
+      },
+      "germany": {
+        "name": "Allemagne",
+        "region": "Europe centrale",
+        "summary": "Une économie solide avec une forte demande dans l’ingénierie et le numérique.",
+        "imageAlt": "Vue de Berlin",
+        "overview": "L’Allemagne propose des perspectives durables dans un marché du travail structuré, avec des villes internationales et une excellente qualité de vie.",
+        "capital": "Berlin",
+        "language": "Allemand",
+        "sectors": "Ingénierie, numérique, santé"
+      },
+      "spain": {
+        "name": "Espagne",
+        "region": "Europe du Sud",
+        "summary": "Un cadre de vie attractif et des opportunités dans le tourisme et la tech.",
+        "imageAlt": "Vue de Madrid",
+        "overview": "L’Espagne séduit par son art de vivre, sa communauté internationale et son écosystème de startup en pleine expansion.",
+        "capital": "Madrid",
+        "language": "Espagnol",
+        "sectors": "Tourisme, technologie, commerce"
+      },
+      "netherlands": {
+        "name": "Pays-Bas",
+        "region": "Europe de l’Ouest",
+        "summary": "Un environnement international pour la logistique, la tech et la finance.",
+        "imageAlt": "Canaux d’Amsterdam",
+        "overview": "Les Pays-Bas offrent un marché du travail ouvert, une qualité de vie élevée et de nombreuses opportunités dans les secteurs innovants.",
+        "capital": "Amsterdam",
+        "language": "Néerlandais, anglais",
+        "sectors": "Logistique, technologie, finance"
+      },
+      "canada": {
+        "name": "Canada",
+        "region": "Amérique du Nord",
+        "summary": "Une destination multiculturelle avec une forte demande de talents qualifiés.",
+        "imageAlt": "Vue de Toronto",
+        "overview": "Le Canada accueille les talents du monde entier avec des programmes d’immigration clairs, des villes dynamiques et de nombreux secteurs en croissance.",
+        "capital": "Ottawa",
+        "language": "Anglais, français",
+        "sectors": "Technologie, santé, construction"
+      }
+    }
+  },
+  "Contact": {
+    "metaTitle": "Contact — Jobaura International",
+    "metaDescription": "Contactez Jobaura International avec un formulaire qui ouvre votre messagerie avec le message prérempli.",
+    "eyebrow": "Contact",
+    "title": "Parlons de votre projet international",
+    "description": "Remplissez le formulaire : votre application e-mail s’ouvre avec tous les champs préremplis. Vous n’avez plus qu’à envoyer.",
+    "nameLabel": "Nom complet",
+    "namePlaceholder": "Votre nom",
+    "emailLabel": "Votre e-mail",
+    "emailPlaceholder": "vous@exemple.com",
+    "subjectLabel": "Objet",
+    "subjectPlaceholder": "Candidature, partenariat, question…",
+    "messageLabel": "Message",
+    "messagePlaceholder": "Présentez votre projet ou votre question…",
+    "submit": "Ouvrir mon e-mail",
+    "helper": "Le site n’envoie rien à votre place : le formulaire prépare le message dans votre messagerie.",
+    "opened": "Votre messagerie devrait s’ouvrir avec le message prérempli. Vérifiez-le puis cliquez sur Envoyer.",
+    "missingEmail": "L’adresse e-mail de contact n’est pas configurée.",
+    "bodyName": "Nom : {name}",
+    "bodyEmail": "E-mail : {email}",
+    "directTitle": "Écrire directement",
+    "directDescription": "Vous pouvez aussi nous écrire sans formulaire, depuis votre messagerie.",
+    "stepsTitle": "Comment ça marche",
+    "step1": "Renseignez vos coordonnées et votre message.",
+    "step2": "Cliquez sur « Ouvrir mon e-mail ».",
+    "step3": "Votre messagerie s’ouvre avec tout le texte ; envoyez le message."
+  },
+  "Jobs": {
+    "metaTitle": "Offres d’emploi — Jobaura International",
+    "metaDescription": "Découvrez nos offres internationales selon le poste, le pays et la langue requise.",
+    "eyebrow": "Nos opportunités",
+    "title": "Trouvez votre prochain poste à l’étranger",
+    "description": "Filtrez nos postes ouverts par intitulé, destination et langue, puis postulez en quelques clics.",
+    "filterTitle": "Filtrer les offres",
+    "titleLabel": "Intitulé du poste",
+    "countryLabel": "Pays",
+    "languageLabel": "Langue requise",
+    "allTitles": "Tous les postes",
+    "allCountries": "Tous les pays",
+    "allLanguages": "Toutes les langues",
+    "clearFilters": "Effacer les filtres",
+    "resultsCount": "{count, plural, one {# offre} other {# offres}}",
+    "noResults": "Aucune offre ne correspond à vos filtres.",
+    "apply": "Postuler",
+    "languages": {
+      "english": "Anglais",
+      "french": "Français",
+      "german": "Allemand",
+      "spanish": "Espagnol",
+      "dutch": "Néerlandais",
+      "polish": "Polonais",
+      "maltese": "Maltais"
+    },
+    "contracts": {
+      "permanent": "CDI",
+      "fixedTerm": "CDD",
+      "internship": "Stage"
+    },
+    "offers": {
+      "software-engineer": {
+        "title": "Ingénieur logiciel",
+        "summary": "Concevez et déployez des services web dans une équipe internationale à Varsovie."
+      },
+      "warehouse-manager": {
+        "title": "Responsable entrepôt",
+        "summary": "Pilotez les opérations logistiques et encadrez une équipe entrepôt en croissance."
+      },
+      "financial-analyst": {
+        "title": "Analyste financier",
+        "summary": "Analysez les données financières et accompagnez les décisions d’investissement."
+      },
+      "customer-support-specialist": {
+        "title": "Spécialiste support client",
+        "summary": "Accompagnez les clients internationaux par e-mail et téléphone en français et en anglais."
+      },
+      "mechanical-engineer": {
+        "title": "Ingénieur mécanique",
+        "summary": "Participez à la conception et à l’amélioration de lignes de production industrielles."
+      },
+      "nurse": {
+        "title": "Infirmier",
+        "summary": "Rejoignez une équipe de santé pluridisciplinaire et accompagnez les patients au quotidien."
+      },
+      "hospitality-manager": {
+        "title": "Responsable hôtellerie",
+        "summary": "Supervisez l’accueil et les opérations d’un établissement touristique à Madrid."
+      },
+      "frontend-developer": {
+        "title": "Développeur frontend",
+        "summary": "Développez des interfaces web accessibles et performantes pour des produits européens."
+      },
+      "logistics-coordinator": {
+        "title": "Coordinateur logistique",
+        "summary": "Coordonnez les flux entre entrepôts, transporteurs et clients internationaux."
+      },
+      "marketing-assistant": {
+        "title": "Assistant marketing",
+        "summary": "Soutenez les campagnes digitales et la création de contenu pour le marché européen."
+      },
+      "data-analyst": {
+        "title": "Analyste de données",
+        "summary": "Transformez les données opérationnelles en indicateurs clairs pour les équipes métier."
+      }
+    }
+  },
+  "About": {
+    "metaTitle": "À propos — Jobaura International",
+    "metaDescription": "Découvrez la mission, les valeurs et l’accompagnement de Jobaura International.",
+    "eyebrow": "À propos de Jobaura",
+    "title": "Relier les talents aux opportunités, sans frontières",
+    "description": "Nous accompagnons les candidats et les entreprises à chaque étape d’un projet international, de la première candidature à l’installation.",
+    "primaryCta": "Parlons de votre projet",
+    "secondaryCta": "Voir les offres",
+    "mission": {
+      "eyebrow": "Notre mission",
+      "title": "Un accompagnement humain pour des parcours internationaux",
+      "body": "Jobaura International accompagne les talents francophones et internationaux vers des opportunités durables à l’étranger. Nous construisons des passerelles entre les compétences, les employeurs et les destinations.",
+      "visualLabel": "Ensemble, plus loin",
+      "points": {
+        "guidance": {
+          "title": "Un conseil personnalisé",
+          "description": "Chaque projet est unique : nous prenons le temps de comprendre votre parcours et vos attentes."
+        },
+        "network": {
+          "title": "Un réseau de confiance",
+          "description": "Nous travaillons avec des employeurs et des partenaires sélectionnés dans nos destinations."
+        },
+        "followUp": {
+          "title": "Un suivi jusqu’à l’installation",
+          "description": "Notre rôle ne s’arrête pas à la signature : nous restons à vos côtés jusqu’à votre arrivée."
+        }
+      }
+    },
+    "values": {
+      "eyebrow": "Nos valeurs",
+      "title": "Ce qui guide notre accompagnement",
+      "description": "Quatre principes concrets qui façonnent notre manière de travailler, chaque jour.",
+      "items": {
+        "expertise": {
+          "title": "Expertise",
+          "description": "Une connaissance fine des marchés, des métiers et des démarches internationales."
+        },
+        "humanity": {
+          "title": "Humanité",
+          "description": "Des échanges directs, empathiques et respectueux, avec de vraies personnes."
+        },
+        "transparency": {
+          "title": "Transparence",
+          "description": "Des informations claires sur les postes, les conditions et les étapes à venir."
+        },
+        "commitment": {
+          "title": "Engagement",
+          "description": "Un suivi rigoureux, jusqu’à ce que votre projet devienne une réalité."
+        }
+      }
+    },
+    "cta": {
+      "eyebrow": "Ensemble",
+      "title": "Prêt à franchir le cap ?",
+      "description": "Échangeons sur votre projet et trouvons la destination qui vous correspond.",
+      "button": "Nous contacter",
+      "secondary": "Découvrir les offres"
+    }
+  }
+}

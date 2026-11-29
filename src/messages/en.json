@@ -1,0 +1,317 @@
+{
+  "Meta": {
+    "siteName": "Jobaura International",
+    "homeTitle": "International recruitment — Jobaura International",
+    "homeDescription": "Jobaura supports candidates seeking work abroad and companies hiring across borders."
+  },
+  "Common": {
+    "skipToContent": "Skip to main content",
+    "loading": "Loading…",
+    "backToTop": "Back to top"
+  },
+  "Errors": {
+    "notFoundTitle": "Page not found",
+    "notFoundDescription": "The page you are looking for does not exist or has moved.",
+    "backHome": "Back to home",
+    "errorTitle": "Something went wrong",
+    "errorDescription": "We could not display this page. Please try again in a moment.",
+    "retry": "Try again"
+  },
+  "Navigation": {
+    "home": "Home",
+    "jobs": "Jobs",
+    "categories": "Destinations",
+    "stories": "Success stories",
+    "about": "About",
+    "contact": "Contact",
+    "apply": "Open application",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "theme": "Theme"
+  },
+  "LocaleSwitcher": {
+    "label": "Select language"
+  },
+  "Theme": {
+    "toggle": "Toggle theme",
+    "light": "Switch to light mode",
+    "dark": "Switch to dark mode"
+  },
+  "Stats": {
+    "title": "Jobaura in numbers",
+    "openJobs": "Open jobs",
+    "visasApproved": "Visas approved",
+    "partners": "Partners",
+    "countries": "Countries"
+  },
+  "ContactLinks": {
+    "phone": "Call Jobaura",
+    "email": "Email Jobaura",
+    "whatsapp": "Chat on WhatsApp",
+    "website": "Visit jobaurainternational.com",
+    "facebook": "Jobaura International on Facebook"
+  },
+  "Footer": {
+    "tagline": "International opportunities, handled with care.",
+    "explore": "Explore",
+    "contact": "Contact",
+    "contactButton": "Contact us",
+    "rights": "© {year} Jobaura International. All rights reserved."
+  },
+  "Home": {
+    "eyebrow": "International recruitment",
+    "title": "Your next role starts beyond borders",
+    "description": "We guide French-speaking and international talent toward lasting opportunities abroad, from the first application to settling in.",
+    "exploreJobs": "Browse jobs",
+    "spontaneousApply": "Apply spontaneously"
+  },
+  "Destinations": {
+    "eyebrow": "Our destinations",
+    "title": "Where do we support you?",
+    "description": "Explore our recruitment countries and find the one that fits your international project.",
+    "searchLabel": "Search destinations",
+    "searchPlaceholder": "Country, region or sector…",
+    "allCountries": "All countries",
+    "searchButton": "Search",
+    "clearSearch": "Clear search",
+    "noResults": "No destinations match your search.",
+    "resultsCount": "{count, plural, one {# destination} other {# destinations}}",
+    "jobs": "{count} opportunities",
+    "explore": "Explore the country",
+    "back": "All destinations",
+    "overviewTitle": "Why choose this destination?",
+    "factsTitle": "Key information",
+    "capital": "Capital",
+    "language": "Language",
+    "sectors": "Key sectors",
+    "opportunities": "Opportunities",
+    "seeJobs": "Browse jobs",
+    "apply": "Open application",
+    "countries": {
+      "poland": {
+        "name": "Poland",
+        "region": "Central Europe",
+        "summary": "A dynamic market for IT, manufacturing and logistics.",
+        "imageAlt": "Aerial view of Warsaw",
+        "overview": "Poland offers a fast-growing professional ecosystem, an affordable cost of living and a good quality of life in its major cities.",
+        "capital": "Warsaw",
+        "language": "Polish",
+        "sectors": "IT, manufacturing, logistics"
+      },
+      "malta": {
+        "name": "Malta",
+        "region": "Mediterranean",
+        "summary": "An attractive hub for financial services, gaming and tourism.",
+        "imageAlt": "Architecture in Valletta",
+        "overview": "Malta combines a Mediterranean lifestyle, an internationally open economy and opportunities across a wide range of specialised sectors.",
+        "capital": "Valletta",
+        "language": "English, Maltese",
+        "sectors": "Financial services, gaming, tourism"
+      },
+      "germany": {
+        "name": "Germany",
+        "region": "Central Europe",
+        "summary": "A strong economy with high demand in engineering and digital roles.",
+        "imageAlt": "View of Berlin",
+        "overview": "Germany offers sustainable prospects in a structured labour market, with international cities and an excellent quality of life.",
+        "capital": "Berlin",
+        "language": "German",
+        "sectors": "Engineering, digital, healthcare"
+      },
+      "spain": {
+        "name": "Spain",
+        "region": "Southern Europe",
+        "summary": "An appealing lifestyle with opportunities in tourism and tech.",
+        "imageAlt": "View of Madrid",
+        "overview": "Spain stands out for its lifestyle, international community and fast-growing startup ecosystem.",
+        "capital": "Madrid",
+        "language": "Spanish",
+        "sectors": "Tourism, technology, retail"
+      },
+      "netherlands": {
+        "name": "Netherlands",
+        "region": "Western Europe",
+        "summary": "An international environment for logistics, tech and finance.",
+        "imageAlt": "Canals of Amsterdam",
+        "overview": "The Netherlands offers an open labour market, a high quality of life and many opportunities in innovative sectors.",
+        "capital": "Amsterdam",
+        "language": "Dutch, English",
+        "sectors": "Logistics, technology, finance"
+      },
+      "canada": {
+        "name": "Canada",
+        "region": "North America",
+        "summary": "A multicultural destination with strong demand for skilled talent.",
+        "imageAlt": "View of Toronto",
+        "overview": "Canada welcomes talent from around the world with clear immigration programmes, dynamic cities and many growing sectors.",
+        "capital": "Ottawa",
+        "language": "English, French",
+        "sectors": "Technology, healthcare, construction"
+      }
+    }
+  },
+  "Contact": {
+    "metaTitle": "Contact — Jobaura International",
+    "metaDescription": "Contact Jobaura International with a form that opens your email app with the message already filled in.",
+    "eyebrow": "Contact",
+    "title": "Let’s talk about your international project",
+    "description": "Fill in the form: your email app opens with every field pre-filled. All you have to do is send.",
+    "nameLabel": "Full name",
+    "namePlaceholder": "Your name",
+    "emailLabel": "Your email",
+    "emailPlaceholder": "you@example.com",
+    "subjectLabel": "Subject",
+    "subjectPlaceholder": "Application, partnership, question…",
+    "messageLabel": "Message",
+    "messagePlaceholder": "Tell us about your project or your question…",
+    "submit": "Open my email",
+    "helper": "The site does not send anything for you: the form prepares the message in your email app.",
+    "opened": "Your email app should open with the message pre-filled. Check it, then click Send.",
+    "missingEmail": "The contact email address is not configured.",
+    "bodyName": "Name: {name}",
+    "bodyEmail": "Email: {email}",
+    "directTitle": "Write directly",
+    "directDescription": "You can also email us without the form, straight from your email app.",
+    "stepsTitle": "How it works",
+    "step1": "Enter your details and your message.",
+    "step2": "Click “Open my email”.",
+    "step3": "Your email app opens with everything filled in; send the message."
+  },
+  "Jobs": {
+    "metaTitle": "Jobs — Jobaura International",
+    "metaDescription": "Browse international job opportunities by position, country and required language.",
+    "eyebrow": "Our opportunities",
+    "title": "Find your next role abroad",
+    "description": "Filter our open positions by job title, destination and language, then apply in a few clicks.",
+    "filterTitle": "Filter jobs",
+    "titleLabel": "Job title",
+    "countryLabel": "Country",
+    "languageLabel": "Required language",
+    "allTitles": "All job titles",
+    "allCountries": "All countries",
+    "allLanguages": "All languages",
+    "clearFilters": "Clear filters",
+    "resultsCount": "{count, plural, one {# job} other {# jobs}}",
+    "noResults": "No jobs match your filters.",
+    "apply": "Apply",
+    "languages": {
+      "english": "English",
+      "french": "French",
+      "german": "German",
+      "spanish": "Spanish",
+      "dutch": "Dutch",
+      "polish": "Polish",
+      "maltese": "Maltese"
+    },
+    "contracts": {
+      "permanent": "Permanent",
+      "fixedTerm": "Fixed term",
+      "internship": "Internship"
+    },
+    "offers": {
+      "software-engineer": {
+        "title": "Software engineer",
+        "summary": "Design and ship web services in an international team based in Warsaw."
+      },
+      "warehouse-manager": {
+        "title": "Warehouse manager",
+        "summary": "Lead logistics operations and manage a growing warehouse team."
+      },
+      "financial-analyst": {
+        "title": "Financial analyst",
+        "summary": "Analyse financial data and support investment decisions."
+      },
+      "customer-support-specialist": {
+        "title": "Customer support specialist",
+        "summary": "Support international customers by email and phone in English and French."
+      },
+      "mechanical-engineer": {
+        "title": "Mechanical engineer",
+        "summary": "Contribute to the design and improvement of industrial production lines."
+      },
+      "nurse": {
+        "title": "Nurse",
+        "summary": "Join a multidisciplinary care team and support patients every day."
+      },
+      "hospitality-manager": {
+        "title": "Hospitality manager",
+        "summary": "Oversee guest services and operations of a hospitality venue in Madrid."
+      },
+      "frontend-developer": {
+        "title": "Frontend developer",
+        "summary": "Build accessible, high-performance web interfaces for European products."
+      },
+      "logistics-coordinator": {
+        "title": "Logistics coordinator",
+        "summary": "Coordinate flows between warehouses, carriers and international clients."
+      },
+      "marketing-assistant": {
+        "title": "Marketing assistant",
+        "summary": "Support digital campaigns and content creation for the European market."
+      },
+      "data-analyst": {
+        "title": "Data analyst",
+        "summary": "Turn operational data into clear insights for business teams."
+      }
+    }
+  },
+  "About": {
+    "metaTitle": "About us — Jobaura International",
+    "metaDescription": "Discover the mission, values and support behind Jobaura International.",
+    "eyebrow": "About Jobaura",
+    "title": "Connecting talent with opportunity, across borders",
+    "description": "We support candidates and companies through every stage of an international project, from the first application to settling in.",
+    "primaryCta": "Talk about your project",
+    "secondaryCta": "Browse jobs",
+    "mission": {
+      "eyebrow": "Our mission",
+      "title": "Human guidance for international journeys",
+      "body": "Jobaura International helps French-speaking and international talent find lasting opportunities abroad. We build bridges between skills, employers and destinations.",
+      "visualLabel": "Together, further",
+      "points": {
+        "guidance": {
+          "title": "Tailored advice",
+          "description": "Every project is unique: we take time to understand your background and your goals."
+        },
+        "network": {
+          "title": "A trusted network",
+          "description": "We work with carefully selected employers and partners in our destinations."
+        },
+        "followUp": {
+          "title": "Support through arrival",
+          "description": "Our role does not end with the contract: we stay by your side until you settle in."
+        }
+      }
+    },
+    "values": {
+      "eyebrow": "Our values",
+      "title": "What guides our support",
+      "description": "Four concrete principles that shape how we work, every day.",
+      "items": {
+        "expertise": {
+          "title": "Expertise",
+          "description": "A deep understanding of markets, roles and international procedures."
+        },
+        "humanity": {
+          "title": "Humanity",
+          "description": "Direct, empathetic and respectful conversations with real people."
+        },
+        "transparency": {
+          "title": "Transparency",
+          "description": "Clear information about roles, conditions and the steps ahead."
+        },
+        "commitment": {
+          "title": "Commitment",
+          "description": "Careful follow-up until your project becomes a reality."
+        }
+      }
+    },
+    "cta": {
+      "eyebrow": "Together",
+      "title": "Ready to take the leap?",
+      "description": "Let’s talk about your project and find the destination that fits you.",
+      "button": "Contact us",
+      "secondary": "Explore opportunities"
+    }
+  }
+}

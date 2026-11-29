@@ -1,0 +1,8 @@
+{
+  "/apple-icon.png/route": "/apple-icon.png",
+  "/icon.png/route": "/icon.png",
+  "/_not-found/page": "/_not-found",
+  "/[locale]/contact/page": "/[locale]/contact",
+  "/[locale]/page": "/[locale]",
+  "/[locale]/destinations/[slug]/page": "/[locale]/destinations/[slug]"
+}

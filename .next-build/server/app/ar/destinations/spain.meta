@@ -1,0 +1,15 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/[locale]/layout,_N_T_/[locale]/destinations/layout,_N_T_/[locale]/destinations/[slug]/layout,_N_T_/[locale]/destinations/[slug]/page,_N_T_/ar/destinations/spain"
+  },
+  "routeCache": {
+    "key": "/route-cache/APP_PAGE/bfb902196102b3b23f8849bbbb05bb5545d9dae502c95fde32a1188c3873f147/$/ar/destinations/spain",
+    "owner": {
+      "kind": "APP_PAGE",
+      "sourceRoute": "/[locale]/destinations/[slug]/page"
+    },
+    "isFallback": false
+  }
+}
