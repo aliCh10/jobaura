@@ -1,6 +1,7 @@
 import type {Metadata} from 'next';
 import {getTranslations, setRequestLocale} from 'next-intl/server';
 import {notFound} from 'next/navigation';
+import {ApplyForm} from '@/components/forms/ApplyForm';
 import {buttonStyles} from '@/components/ui/Button';
 import {Container} from '@/components/ui/Container';
 import {Reveal} from '@/components/ui/Reveal';
@@ -110,13 +111,18 @@ export default async function ApplyPage({params}: ApplyPageProps) {
         className="border-b border-line bg-surfaceAlt/40 py-16 sm:py-20"
       >
         <Container>
-          <Reveal className="mx-auto max-w-2xl text-center">
-            <h2 className="text-2xl font-bold tracking-tight text-ink">
-              {t('formTitle')}
-            </h2>
-            <p className="mt-3 text-sm leading-6 text-ink-muted">
-              {t('formDescription')}
-            </p>
+          <Reveal>
+            <div className="mx-auto max-w-2xl text-center">
+              <h2 className="text-2xl font-bold tracking-tight text-ink">
+                {t('formTitle')}
+              </h2>
+              <p className="mt-3 text-sm leading-6 text-ink-muted">
+                {t('formDescription')}
+              </p>
+            </div>
+            <div className="mx-auto mt-10 max-w-4xl">
+              <ApplyForm />
+            </div>
           </Reveal>
         </Container>
       </section>

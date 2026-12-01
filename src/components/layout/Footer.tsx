@@ -110,7 +110,8 @@ export function Footer({phone, email, website, facebook}: FooterProps) {
   const links = [
     {href: '/jobs', label: nav('jobs')},
     {href: '/about', label: nav('about')},
-    {href: '/apply', label: nav('apply')}
+    {href: '/apply', label: nav('apply')},
+    {href: '/privacy', label: t('privacy')}
   ];
 
   const contactLinkClass =

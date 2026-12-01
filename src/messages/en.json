@@ -55,6 +55,7 @@
     "explore": "Explore",
     "contact": "Contact",
     "contactButton": "Contact us",
+    "privacy": "Privacy",
     "rights": "© {year} Jobaura International. All rights reserved."
   },
   "Home": {
@@ -136,7 +137,49 @@
     "whatsappMessage": "Hello, I would like to send an open application. Could you tell me about the process?",
     "emailSubject": "Open application — Jobaura International",
     "formTitle": "Application form",
-    "formDescription": "This space is ready for the form. For now, please use the buttons above."
+    "formDescription": "Fill in the form below to send your application with your CV.",
+    "form": {
+      "fullNameLabel": "Full name",
+      "fullNamePlaceholder": "First and last name",
+      "emailLabel": "Email address",
+      "emailPlaceholder": "you@example.com",
+      "phoneLabel": "Phone",
+      "phonePlaceholder": "+216 00 000 000",
+      "countryLabel": "Country of residence",
+      "countryPlaceholder": "Your current country",
+      "targetLabel": "Target country or job",
+      "targetPlaceholder": "Select a destination",
+      "targetOther": "Other",
+      "messageLabel": "Message (optional)",
+      "messagePlaceholder": "Briefly introduce your profile and your project…",
+      "cvLabel": "CV",
+      "cvButton": "Add my CV",
+      "cvRemove": "Remove file",
+      "cvHint": "Accepted formats: PDF, DOC, DOCX. Maximum size: 5 MB.",
+      "consentLabel": "I agree that my data may be used to review my application, in line with the <link>privacy policy</link>.",
+      "submit": "Send my application",
+      "submitting": "Sending…",
+      "success": "Your application has been sent. Our team will get back to you.",
+      "fallbackTitle": "Sending failed?",
+      "fallbackDescription": "You can also contact us directly:",
+      "errors": {
+        "fullName": "Please enter your full name.",
+        "email": "Please enter a valid email address.",
+        "phone": "Please enter a valid phone number.",
+        "country": "Please enter your country of residence.",
+        "target": "Please select a destination or “Other”.",
+        "maxLength": "This field is too long.",
+        "consent": "Your consent is required to send the application.",
+        "validation": "Please check the information you entered.",
+        "fileRequired": "Please add your CV.",
+        "fileTooLarge": "The file is larger than 5 MB.",
+        "fileType": "Unsupported format: please use a PDF, DOC or DOCX file.",
+        "rateLimited": "Too many attempts. Please try again in an hour or contact us directly.",
+        "mailFailed": "The message could not be sent. Please try again or contact us directly.",
+        "serverError": "A server error occurred. Please try again or use the buttons below.",
+        "devUnavailable": "The form is not available in local development mode. Please use WhatsApp or email."
+      }
+    }
   },
   "Jobs": {
     "metaTitle": "Jobs — Jobaura International",
@@ -270,5 +313,23 @@
       "button": "Contact us",
       "secondary": "Explore opportunities"
     }
+  },
+  "Privacy": {
+    "metaTitle": "Privacy — Jobaura International",
+    "metaDescription": "How Jobaura International handles data submitted with an application.",
+    "eyebrow": "Privacy",
+    "title": "Privacy policy",
+    "intro": "This page explains in simple terms which data is processed when you submit an application.",
+    "collectedTitle": "Data collected",
+    "collectedBody": "We receive your identity, contact details, CV and, if you choose to provide one, your message.",
+    "purposeTitle": "Purpose",
+    "purposeBody": "This data is used only to review your application and discuss it with you.",
+    "recipientTitle": "Recipient",
+    "recipientBody": "Only the Jobaura International team has access to this information.",
+    "retentionTitle": "Retention",
+    "retentionBody": "CVs may be stored on the server for a limited period (duration to be validated by the client).",
+    "rightsTitle": "Your rights",
+    "rightsBody": "You may request access, correction or deletion of your data by writing to {email}.",
+    "home": "Back to home"
   }
 }

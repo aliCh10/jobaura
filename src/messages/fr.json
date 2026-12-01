@@ -55,6 +55,7 @@
     "explore": "Explorer",
     "contact": "Contact",
     "contactButton": "Nous contacter",
+    "privacy": "Confidentialité",
     "rights": "© {year} Jobaura International. Tous droits réservés."
   },
   "Home": {
@@ -136,7 +137,49 @@
     "whatsappMessage": "Bonjour, je souhaite envoyer une candidature spontanée. Pouvez-vous m’indiquer la procédure ?",
     "emailSubject": "Candidature spontanée — Jobaura International",
     "formTitle": "Formulaire de candidature",
-    "formDescription": "Cet espace est préparé pour accueillir le formulaire. Pour l’instant, utilisez les boutons ci-dessus."
+    "formDescription": "Renseignez le formulaire ci-dessous pour envoyer votre candidature avec votre CV.",
+    "form": {
+      "fullNameLabel": "Nom complet",
+      "fullNamePlaceholder": "Prénom et nom",
+      "emailLabel": "Adresse e-mail",
+      "emailPlaceholder": "vous@exemple.com",
+      "phoneLabel": "Téléphone",
+      "phonePlaceholder": "+216 00 000 000",
+      "countryLabel": "Pays de résidence",
+      "countryPlaceholder": "Votre pays actuel",
+      "targetLabel": "Pays ou offre visé",
+      "targetPlaceholder": "Sélectionnez une destination",
+      "targetOther": "Autre",
+      "messageLabel": "Message (facultatif)",
+      "messagePlaceholder": "Présentez brièvement votre profil et votre projet…",
+      "cvLabel": "CV",
+      "cvButton": "Ajouter mon CV",
+      "cvRemove": "Retirer le fichier",
+      "cvHint": "Formats acceptés : PDF, DOC, DOCX. Taille maximale : 5 Mo.",
+      "consentLabel": "J’accepte que mes données soient utilisées pour l’étude de ma candidature, conformément à la <link>politique de confidentialité</link>.",
+      "submit": "Envoyer ma candidature",
+      "submitting": "Envoi en cours…",
+      "success": "Votre candidature a bien été envoyée. Notre équipe reviendra vers vous.",
+      "fallbackTitle": "L’envoi a échoué ?",
+      "fallbackDescription": "Vous pouvez aussi nous écrire directement :",
+      "errors": {
+        "fullName": "Saisissez votre nom complet.",
+        "email": "Saisissez une adresse e-mail valide.",
+        "phone": "Saisissez un numéro de téléphone valide.",
+        "country": "Saisissez votre pays de résidence.",
+        "target": "Sélectionnez une destination ou « Autre ».",
+        "maxLength": "Ce champ est trop long.",
+        "consent": "Votre accord est nécessaire pour envoyer la candidature.",
+        "validation": "Vérifiez les informations saisies.",
+        "fileRequired": "Ajoutez votre CV.",
+        "fileTooLarge": "Le fichier dépasse 5 Mo.",
+        "fileType": "Format refusé : utilisez un PDF, DOC ou DOCX.",
+        "rateLimited": "Trop de tentatives. Réessayez dans une heure ou contactez-nous directement.",
+        "mailFailed": "L’envoi du message a échoué. Réessayez ou contactez-nous directement.",
+        "serverError": "Une erreur serveur est survenue. Réessayez ou utilisez les boutons ci-dessous.",
+        "devUnavailable": "Le formulaire n’est pas disponible en mode développement local. Utilisez WhatsApp ou l’e-mail."
+      }
+    }
   },
   "Jobs": {
     "metaTitle": "Offres d’emploi — Jobaura International",
@@ -270,5 +313,23 @@
       "button": "Nous contacter",
       "secondary": "Découvrir les offres"
     }
+  },
+  "Privacy": {
+    "metaTitle": "Confidentialité — Jobaura International",
+    "metaDescription": "Comment Jobaura International traite les données transmises lors d’une candidature.",
+    "eyebrow": "Confidentialité",
+    "title": "Politique de confidentialité",
+    "intro": "Cette page explique simplement quelles données sont traitées lorsque vous envoyez une candidature.",
+    "collectedTitle": "Données collectées",
+    "collectedBody": "Nous recevons votre identité, vos coordonnées, votre CV et, si vous le souhaitez, votre message.",
+    "purposeTitle": "Finalité",
+    "purposeBody": "Ces données servent uniquement à étudier votre candidature et à échanger avec vous à ce sujet.",
+    "recipientTitle": "Destinataire",
+    "recipientBody": "Seule l’équipe de Jobaura International accède à ces informations.",
+    "retentionTitle": "Conservation",
+    "retentionBody": "Les CV peuvent être conservés sur le serveur pendant une durée limitée (durée à valider par le client).",
+    "rightsTitle": "Vos droits",
+    "rightsBody": "Vous pouvez demander l’accès, la correction ou la suppression de vos données en écrivant à {email}.",
+    "home": "Retour à l’accueil"
   }
 }

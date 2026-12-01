@@ -5,6 +5,9 @@ build/
 .env
 .env.*
 !.env.example
+/config/mail.php
+/config/*.secret.php
+/config/*.local.php
 /data/uploads/
 *.tsbuildinfo
 npm-debug.log*

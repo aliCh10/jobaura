@@ -1,0 +1,19 @@
+Options -Indexes
+
+<IfModule mod_alias.c>
+  RedirectMatch 403 ^/api/lib(?:/|$)
+  RedirectMatch 403 ^/api/config(?:/|$)
+</IfModule>
+
+<IfModule mod_authz_core.c>
+  <FilesMatch "^(?:mail|config)\.php$|^\.env.*$">
+    Require all denied
+  </FilesMatch>
+</IfModule>
+
+<IfModule !mod_authz_core.c>
+  <FilesMatch "^(?:mail|config)\.php$|^\.env.*$">
+    Order allow,deny
+    Deny from all
+  </FilesMatch>
+</IfModule>
